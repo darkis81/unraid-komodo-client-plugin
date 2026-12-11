@@ -2,12 +2,12 @@
 <!DOCTYPE PLUGIN [
 <!ENTITY name        "komodo-periphery">
 <!ENTITY author      "darkis81 (original plugin by MephistoJB)">
-<!ENTITY version     "2026.11.19.072024">
+<!ENTITY version     "2026.12.11.220640">
 <!ENTITY launch      "Network Services/Komodo Periphery">
 <!ENTITY pluginURL   "https://raw.githubusercontent.com/darkis81/unraid-komodo-client-plugin/main/komodo-periphery.plg">
-<!ENTITY bundle      "komodo-periphery-2026.11.19.072024-x86_64-1.tgz">
-<!ENTITY bundleURL   "https://github.com/darkis81/unraid-komodo-client-plugin/releases/download/v2026.11.19.072024/komodo-periphery-2026.11.19.072024-x86_64-1.tgz">
-<!ENTITY bundleSHA256 "2e1d53f93e72bd0060e7d69a313a753e48b7a38936c8390125ad7fc8101bae12">
+<!ENTITY bundle      "komodo-periphery-2026.12.11.220640-x86_64-1.tgz">
+<!ENTITY bundleURL   "https://github.com/darkis81/unraid-komodo-client-plugin/releases/download/v2026.12.11.220640/komodo-periphery-2026.12.11.220640-x86_64-1.tgz">
+<!ENTITY bundleSHA256 "9808cd6aeeb2d28cc154d285b53c4113634ebd95ea23e508a28701863f55b3b4">
 <!ENTITY supportURL  "https://github.com/darkis81/unraid-komodo-client-plugin/pulls">
 <!ENTITY projectURL  "https://github.com/darkis81/unraid-komodo-client-plugin">
 <!ENTITY readmeURL   "https://github.com/darkis81/unraid-komodo-client-plugin#readme">
@@ -20,6 +20,11 @@
 <DESCRIPTION>Run Komodo Periphery directly on Unraid as a native host service. The plugin keeps configuration under /boot/config/plugins/komodo-periphery and persistent Komodo state under /boot/config/komodo/periphery-agent so updates do not rotate keys or lose onboarding. </DESCRIPTION>
 
 <CHANGES><![CDATA[
+
+## 2026.12.11.220640
+
+- Update Periphery to v2.4.0 with verified SHA256 and daily stable-release checks.
+
 
 ## 2026.11.19.072024
 
@@ -51,10 +56,10 @@
 set -euo pipefail
 
 PLUGIN_NAME="komodo-periphery"
-PLUGIN_VERSION="2026.11.19.072024"
+PLUGIN_VERSION="2026.12.11.220640"
 CFG_DIR="/boot/config/plugins/${PLUGIN_NAME}"
 STATE_DIR="/boot/config/komodo/periphery-agent"
-BUNDLE="${CFG_DIR}/komodo-periphery-2026.11.19.072024-x86_64-1.tgz"
+BUNDLE="${CFG_DIR}/komodo-periphery-2026.12.11.220640-x86_64-1.tgz"
 INSTALL_DIR="/usr/local/emhttp/plugins/${PLUGIN_NAME}"
 RC_TARGET="/usr/local/etc/rc.d/rc.${PLUGIN_NAME}"
 RC_SCRIPT="/etc/rc.d/rc.${PLUGIN_NAME}"
@@ -96,7 +101,7 @@ echo ""
 echo "----------------------------------------------------"
 echo " ${PLUGIN_NAME} installed"
 echo " Plugin version: ${PLUGIN_VERSION}"
-echo " Komodo binary: v2.3.4"
+echo " Komodo binary: v2.4.0"
 echo "----------------------------------------------------"
 echo ""
 ]]></INLINE>

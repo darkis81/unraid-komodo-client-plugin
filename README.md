@@ -93,9 +93,9 @@ This repository does not commit the upstream Komodo binary. Instead, the build s
 
 Current upstream pin:
 
-- Komodo release: `v2.3.4`
+- Komodo release: `v2.4.0`
 - binary asset: `periphery-x86_64`
-- upstream SHA256: `46d50313970aea59d293bbe237648f4becea74e8abc2f30f1bb62b73456fc72e`
+- upstream SHA256: `ff36cbf8310cdb2497c57189eaa445b3830a0a82580881c41d74b037a4baf369`
 
 Run:
 

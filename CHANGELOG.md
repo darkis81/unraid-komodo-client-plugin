@@ -1,5 +1,10 @@
 # Changelog
 
+## 2026.12.11.220640
+
+- Update Periphery to v2.4.0 with verified SHA256 and daily stable-release checks.
+
+
 ## 2026.11.19.072024
 
 - Update Periphery to v2.3.4 with verified SHA256 and daily stable-release checks.
